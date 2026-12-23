@@ -1,4 +1,4 @@
-<img src="banner.gif" alt="Wojciech Zombirt, Computer Science student, with a swimming betta fish" width="100%">
+<img src="banner.webp" alt="Wojciech Zombirt, Computer Science student, with betta fish swimming past" width="100%">
 
 ### Hi, I'm Wojciech
 Second-year Computer Science student at Lodz University of Technology (IFE, English-taught programme).
