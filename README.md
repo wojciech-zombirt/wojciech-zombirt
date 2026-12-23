@@ -1,4 +1,4 @@
-<img src="betta-duel.webp" width="820" alt="Wojciech Zombirt, Computer Science student at Lodz University of Technology">
+<p align="center"><img src="betta-duel.webp" width="820" alt="Wojciech Zombirt, Computer Science student at Lodz University of Technology"></p>
 
 **Second-year Computer Science student looking for a junior IT role.**<br>
 I study in English at Lodz University of Technology (IFE) and write JavaScript, Python, Java and C++.
@@ -6,7 +6,7 @@ I study in English at Lodz University of Technology (IFE) and write JavaScript, 
 ### Projects
 Each fish is a project. Click one to see the code.
 
-<p>
+<p align="center">
 <a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="fish/shift-swap-board.webp"><img src="fish/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
 <a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="fish/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
 <a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="fish/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>

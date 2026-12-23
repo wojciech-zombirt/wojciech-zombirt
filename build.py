@@ -39,10 +39,10 @@ if odd and not (ROOT / f"fish/{shown[0]['repo']}-wide.webp").exists():
 cards = "\n".join(card(p, odd and i == 0) for i, p in enumerate(shown))
 banner = data["banner"]
 parts = [
-    f'<img src="{banner["file"]}" width="820" alt="{banner["alt"]}">',
+    f'<p align="center"><img src="{banner["file"]}" width="820" alt="{banner["alt"]}"></p>',
     "<br>\n".join(data["intro"]),
     "### Projects\nEach fish is a project. Click one to see the code.",
-    f"<p>\n{cards}\n</p>",
+    f"<p align=\"center\">\n{cards}\n</p>",
     "### How they work",
     *map(details, projects),
 ]
