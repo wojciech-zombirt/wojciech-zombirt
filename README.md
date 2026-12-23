@@ -8,4 +8,4 @@ I like building things that solve a real problem or move a real robot.
 - [Robot car RL](https://github.com/wojciech-zombirt/robot-car-rl): training simulations for a camera robot car
 - [Celcat to Google Calendar](https://github.com/wojciech-zombirt/celcat-to-google-calendar): university timetable sync
 
-I use AI assistants in some projects. Open to junior IT roles.
+Open to junior IT roles.
