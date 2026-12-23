@@ -1,49 +1,66 @@
-<img src="betta-duel.webp" alt="Wojciech Zombirt, Computer Science student, next to a red betta fish as a blue one swims past behind it" width="100%">
+<img src="betta-duel.webp" width="820" alt="Wojciech Zombirt, Computer Science student at Lodz University of Technology">
 
-### Hi, I'm Wojciech
-Second-year Computer Science student at Lodz University of Technology (IFE, English-taught programme).
-I like building things that solve a real problem or move a real robot.
+**Second-year Computer Science student looking for a junior IT role.**<br>
+I study in English at Lodz University of Technology (IFE) and write JavaScript, Python, Java and C++.
 
-### My projects
-Each fish is one of my projects. The more code, the bigger the fish. Click a fish to open its code, or expand a project below to read about it.
+### Projects
+Each fish is a project. Click one to see the code.
 
-<p align="center">
-  <a href="https://github.com/wojciech-zombirt/shift-swap-board"><img src="fish/shift-swap-board.webp" width="32%" alt="Shift swap board, JavaScript: lifeguards give away and take pool shifts"></a>
-  <a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="fish/robot-car-rl.webp" width="32%" alt="Robot car RL, Python: training simulations for a camera robot car"></a>
-  <a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="fish/celcat-to-google-calendar.webp" width="32%" alt="Celcat to Google Calendar, JavaScript: university timetable sync"></a>
+<p>
+<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="fish/shift-swap-board.webp"><img src="fish/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
+<a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="fish/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
+<a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="fish/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>
+<a href="https://github.com/wojciech-zombirt/java-projects"><img src="fish/java-projects.webp" width="408" alt="Java projects, Java: Shopping list, phone book, vectors"></a>
+<a href="https://github.com/wojciech-zombirt/cpp-projects"><img src="fish/cpp-projects.webp" width="408" alt="C++ projects, C++: Matrix, polynomial, complex, stack"></a>
 </p>
 
+### How they work
+
 <details>
-<summary><b>Shift swap board</b>: lifeguards trade pool shifts</summary>
-<br>
+<summary><b>Shift swap board</b>: JavaScript, Netlify Functions, Web Push</summary>
 
-A mobile-first web app where lifeguards see who is giving away, taking or swapping pool shifts. The interface is in Polish.
-
-**Built with:** HTML, JavaScript, Netlify Functions
+- Lifeguards see who is giving away, taking or swapping a shift.
+- Made for phones first. The interface is in Polish.
+- Shifts are stored in Netlify Blobs, and phones can get push notifications.
 
 [Open the code](https://github.com/wojciech-zombirt/shift-swap-board)
 </details>
 
 <details>
-<summary><b>Robot car RL</b>: training sims for a real robot car</summary>
-<br>
+<summary><b>Robot car RL</b>: Python, Gymnasium, PyGAD, Unity ML-Agents</summary>
 
-Simulations for a small camera car (Arduino Uno + ESP32-CAM). In the 2D soccer game the car only sees what its camera could see, and a small neural network evolves to push the ball into the goal. There is also a Unity setup for driving to a ball.
-
-**Built with:** Python, Gymnasium, PyGAD, Unity ML-Agents
+- Made for a real camera car with an Arduino Uno and an ESP32-CAM.
+- In the 2D soccer game the car only sees what its camera could see. A small neural network evolves to push the ball into the goal.
+- A separate Unity setup is for training the car to drive to a ball.
 
 [Open the code](https://github.com/wojciech-zombirt/robot-car-rl)
 </details>
 
 <details>
-<summary><b>Celcat to Google Calendar</b>: timetable sync for students</summary>
-<br>
+<summary><b>Celcat to Calendar</b>: JavaScript, Google Apps Script</summary>
 
-Keeps a Google Calendar in step with a university timetable. It syncs every 6 hours, skips classes you don't attend, and refuses to sync if the timetable returns suspiciously little data.
-
-**Built with:** JavaScript, Google Apps Script
+- Adds, moves and removes classes every 6 hours.
+- Skips modules the student does not attend.
+- Stops if the timetable returns too little data, so classes are not deleted by mistake.
 
 [Open the code](https://github.com/wojciech-zombirt/celcat-to-google-calendar)
 </details>
 
-Open to junior IT roles.
+<details>
+<summary><b>Java projects</b>: Java, university course</summary>
+
+- Shopping list: picks products from a CSV catalogue and saves the list to a file.
+- Telephone directory: sorts people and companies by number and rejects duplicates.
+- Vector sum: adds vectors of equal length and asks again if the lengths differ.
+
+[Open the code](https://github.com/wojciech-zombirt/java-projects)
+</details>
+
+<details>
+<summary><b>C++ projects</b>: C++, university course</summary>
+
+- Four classes: matrix, polynomial, complex number and stack.
+- They cover operator overloading, exceptions, safe copying and manual memory management.
+
+[Open the code](https://github.com/wojciech-zombirt/cpp-projects)
+</details>

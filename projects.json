@@ -1,0 +1,61 @@
+{
+  "banner": {
+    "file": "betta-duel.webp",
+    "alt": "Wojciech Zombirt, Computer Science student at Lodz University of Technology"
+  },
+  "intro": [
+    "**Second-year Computer Science student looking for a junior IT role.**",
+    "I study in English at Lodz University of Technology (IFE) and write JavaScript, Python, Java and C++."
+  ],
+  "projects": [
+    {
+      "repo": "shift-swap-board", "title": "Shift swap board", "line": "Lifeguards trade pool shifts",
+      "language": "JavaScript", "fish": 0,
+      "stack": ["JavaScript", "Netlify Functions", "Web Push"],
+      "details": [
+        "Lifeguards see who is giving away, taking or swapping a shift.",
+        "Made for phones first. The interface is in Polish.",
+        "Shifts are stored in Netlify Blobs, and phones can get push notifications."
+      ]
+    },
+    {
+      "repo": "robot-car-rl", "title": "Robot car RL", "line": "Training sims for a robot car",
+      "language": "Python", "fish": 1,
+      "stack": ["Python", "Gymnasium", "PyGAD", "Unity ML-Agents"],
+      "details": [
+        "Made for a real camera car with an Arduino Uno and an ESP32-CAM.",
+        "In the 2D soccer game the car only sees what its camera could see. A small neural network evolves to push the ball into the goal.",
+        "A separate Unity setup is for training the car to drive to a ball."
+      ]
+    },
+    {
+      "repo": "celcat-to-google-calendar", "title": "Celcat to Calendar", "line": "Timetable sync for students",
+      "language": "JavaScript", "fish": 2,
+      "stack": ["JavaScript", "Google Apps Script"],
+      "details": [
+        "Adds, moves and removes classes every 6 hours.",
+        "Skips modules the student does not attend.",
+        "Stops if the timetable returns too little data, so classes are not deleted by mistake."
+      ]
+    },
+    {
+      "repo": "java-projects", "title": "Java projects", "line": "Shopping list, phone book, vectors",
+      "language": "Java", "fish": 3,
+      "stack": ["Java", "university course"],
+      "details": [
+        "Shopping list: picks products from a CSV catalogue and saves the list to a file.",
+        "Telephone directory: sorts people and companies by number and rejects duplicates.",
+        "Vector sum: adds vectors of equal length and asks again if the lengths differ."
+      ]
+    },
+    {
+      "repo": "cpp-projects", "title": "C++ projects", "line": "Matrix, polynomial, complex, stack",
+      "language": "C++", "fish": 4,
+      "stack": ["C++", "university course"],
+      "details": [
+        "Four classes: matrix, polynomial, complex number and stack.",
+        "They cover operator overloading, exceptions, safe copying and manual memory management."
+      ]
+    }
+  ]
+}
