@@ -1,4 +1,4 @@
-<img src="betta-hero.webp" alt="Wojciech Zombirt, Computer Science student, next to a red betta fish gliding through dark water" width="100%">
+<img src="betta-duel.webp" alt="Wojciech Zombirt, Computer Science student, next to a red betta fish as a blue one swims past behind it" width="100%">
 
 ### Hi, I'm Wojciech
 Second-year Computer Science student at Lodz University of Technology (IFE, English-taught programme).
