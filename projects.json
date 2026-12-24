@@ -38,6 +38,17 @@
         "Skips modules the student does not attend.",
         "Stops if the timetable returns too little data, so classes are not deleted by mistake."
       ]
+    },
+    {
+      "repo": "nas-enclosure", "title": "NAS enclosure", "line": "3D-printable case for 4 drives",
+      "language": "3D model",
+      "stack": ["3D model", "STL", "home server"],
+      "details": [
+        "Holds four 3.5-inch drives in Dell server trays. Each drive slides out from the front.",
+        "Split into two halves, so it fits a small 180 x 180 mm printer.",
+        "Made for my home server, an old laptop with Ubuntu Server and Docker.",
+        "GitHub shows the STL files in 3D, so you can rotate the parts in the browser."
+      ]
     }
   ],
   "coursework": [

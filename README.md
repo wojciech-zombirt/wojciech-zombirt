@@ -7,9 +7,10 @@ I study in English at Lodz University of Technology (IFE) and write JavaScript, 
 Click a card to see the code.
 
 <p align="center">
-<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="cards/shift-swap-board.webp"><img src="cards/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
+<a href="https://github.com/wojciech-zombirt/shift-swap-board"><img src="cards/shift-swap-board.webp" width="408" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></a>
 <a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="cards/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
 <a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="cards/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>
+<a href="https://github.com/wojciech-zombirt/nas-enclosure"><img src="cards/nas-enclosure.webp" width="408" alt="NAS enclosure, 3D model: 3D-printable case for 4 drives"></a>
 </p>
 
 ### How they work
@@ -43,6 +44,17 @@ Click a card to see the code.
 - Stops if the timetable returns too little data, so classes are not deleted by mistake.
 
 [Open the code](https://github.com/wojciech-zombirt/celcat-to-google-calendar)
+</details>
+
+<details>
+<summary><b>NAS enclosure</b>: 3D model, STL, home server</summary>
+
+- Holds four 3.5-inch drives in Dell server trays. Each drive slides out from the front.
+- Split into two halves, so it fits a small 180 x 180 mm printer.
+- Made for my home server, an old laptop with Ubuntu Server and Docker.
+- GitHub shows the STL files in 3D, so you can rotate the parts in the browser.
+
+[Open the code](https://github.com/wojciech-zombirt/nas-enclosure)
 </details>
 
 ### University coursework
