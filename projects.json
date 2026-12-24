@@ -19,6 +19,17 @@
       ]
     },
     {
+      "repo": "home-server", "title": "Home server", "line": "Old laptop, own cloud and ad blocker",
+      "language": "Linux",
+      "stack": ["Ubuntu Server", "Docker Compose", "Tailscale", "SSH"],
+      "details": [
+        "Pi-hole blocks ads for every device at home.",
+        "Nextcloud keeps my files. Immich keeps my photos and a shared family album.",
+        "No open router ports. Away from home I connect through a VPN.",
+        "Each service has its own Docker Compose file and starts again by itself."
+      ]
+    },
+    {
       "repo": "robot-car-rl", "title": "Robot car RL", "line": "Training sims for a robot car",
       "language": "Python",
       "stack": ["Python", "Gymnasium", "PyGAD", "Unity ML-Agents"],

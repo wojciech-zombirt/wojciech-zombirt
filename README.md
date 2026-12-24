@@ -7,7 +7,8 @@ I study in English at Lodz University of Technology (IFE) and write JavaScript, 
 Click a card to see the code.
 
 <p align="center">
-<a href="https://github.com/wojciech-zombirt/shift-swap-board"><img src="cards/shift-swap-board.webp" width="408" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></a>
+<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="cards/shift-swap-board.webp"><img src="cards/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
+<a href="https://github.com/wojciech-zombirt/home-server"><img src="cards/home-server.webp" width="408" alt="Home server, Linux: Old laptop, own cloud and ad blocker"></a>
 <a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="cards/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
 <a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="cards/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>
 <a href="https://github.com/wojciech-zombirt/nas-enclosure"><img src="cards/nas-enclosure.webp" width="408" alt="NAS enclosure, 3D model: 3D-printable case for 4 drives"></a>
@@ -23,6 +24,17 @@ Click a card to see the code.
 - Shifts are stored in Netlify Blobs, and phones can get push notifications.
 
 [Open the code](https://github.com/wojciech-zombirt/shift-swap-board)
+</details>
+
+<details>
+<summary><b>Home server</b>: Ubuntu Server, Docker Compose, Tailscale, SSH</summary>
+
+- Pi-hole blocks ads for every device at home.
+- Nextcloud keeps my files. Immich keeps my photos and a shared family album.
+- No open router ports. Away from home I connect through a VPN.
+- Each service has its own Docker Compose file and starts again by itself.
+
+[Open the code](https://github.com/wojciech-zombirt/home-server)
 </details>
 
 <details>
