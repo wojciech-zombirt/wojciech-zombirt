@@ -7,7 +7,7 @@ I study in English at Lodz University of Technology (IFE) and write JavaScript, 
 Click a card to see the code.
 
 <p align="center">
-<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="cards/shift-swap-board.webp"><img src="cards/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
+<a href="https://github.com/wojciech-zombirt/shift-swap-board"><img src="cards/shift-swap-board.webp" width="408" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></a>
 <a href="https://github.com/wojciech-zombirt/home-server"><img src="cards/home-server.webp" width="408" alt="Home server, Linux: Old laptop, own cloud and ad blocker"></a>
 <a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="cards/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
 <a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="cards/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>

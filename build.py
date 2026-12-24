@@ -8,15 +8,10 @@ ROOT = Path(__file__).parent
 URL = "https://github.com/wojciech-zombirt/"
 
 
-def card(p, wide):
-    name = f"cards/{p['repo']}"
+def card(p):
     alt = f"{p['title']}, {p['language']}: {p['line']}"
-    if wide:
-        img = (f'<picture><source media="(max-width: 600px)" srcset="{name}.webp">'
-               f'<img src="{name}-wide.webp" width="820" alt="{alt}"></picture>')
-    else:
-        img = f'<img src="{name}.webp" width="408" alt="{alt}">'
-    return f'<a href="{URL}{p["repo"]}">{img}</a>'
+    return (f'<a href="{URL}{p["repo"]}">'
+            f'<img src="cards/{p["repo"]}.webp" width="408" alt="{alt}"></a>')
 
 
 def details(p):
@@ -32,12 +27,7 @@ for p in projects:
     if p not in shown:
         print("No picture yet:", p["repo"])
 
-# With an odd number of cards the first one is wide, so no card is left alone.
-odd = len(shown) % 2 == 1
-if odd and not (ROOT / f"cards/{shown[0]['repo']}-wide.webp").exists():
-    raise SystemExit(f"Missing wide picture: {shown[0]['repo']}")
-
-cards = "\n".join(card(p, odd and i == 0) for i, p in enumerate(shown))
+cards = "\n".join(card(p) for p in shown)
 banner = data["banner"]
 parts = [
     f'<p align="center"><img src="{banner["file"]}" width="820" alt="{banner["alt"]}"></p>',
