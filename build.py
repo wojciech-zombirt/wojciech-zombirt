@@ -41,7 +41,7 @@ banner = data["banner"]
 parts = [
     f'<p align="center"><img src="{banner["file"]}" width="820" alt="{banner["alt"]}"></p>',
     "<br>\n".join(data["intro"]),
-    "### Projects\nEach fish is a project. Click one to see the code.",
+    "### Projects\nClick a card to see the code.",
     f"<p align=\"center\">\n{cards}\n</p>",
     "### How they work",
     *map(details, projects),

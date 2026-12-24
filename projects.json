@@ -25,6 +25,7 @@
       "details": [
         "Made for a real camera car with an Arduino Uno and an ESP32-CAM.",
         "In the 2D soccer game the car only sees what its camera could see. A small neural network evolves to push the ball into the goal.",
+        "After one training run of 40 generations, the car scored in 18 of 20 new games.",
         "A separate Unity setup is for training the car to drive to a ball."
       ]
     },
