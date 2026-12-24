@@ -1,5 +1,6 @@
 """Builds README.md from projects.json. To add a project: add an entry there,
-put its picture in fish/<repo>.webp and run: python build.py"""
+put its picture in cards/<repo>.webp and run: python build.py
+Smaller university work goes in "coursework" and needs no picture."""
 import json
 from pathlib import Path
 
@@ -8,7 +9,7 @@ URL = "https://github.com/wojciech-zombirt/"
 
 
 def card(p, wide):
-    name = f"fish/{p['repo']}"
+    name = f"cards/{p['repo']}"
     alt = f"{p['title']}, {p['language']}: {p['line']}"
     if wide:
         img = (f'<picture><source media="(max-width: 600px)" srcset="{name}.webp">'
@@ -26,14 +27,14 @@ def details(p):
 
 data = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
 projects = data["projects"]
-shown = [p for p in projects if (ROOT / f"fish/{p['repo']}.webp").exists()]
+shown = [p for p in projects if (ROOT / f"cards/{p['repo']}.webp").exists()]
 for p in projects:
     if p not in shown:
         print("No picture yet:", p["repo"])
 
 # With an odd number of cards the first one is wide, so no card is left alone.
 odd = len(shown) % 2 == 1
-if odd and not (ROOT / f"fish/{shown[0]['repo']}-wide.webp").exists():
+if odd and not (ROOT / f"cards/{shown[0]['repo']}-wide.webp").exists():
     raise SystemExit(f"Missing wide picture: {shown[0]['repo']}")
 
 cards = "\n".join(card(p, odd and i == 0) for i, p in enumerate(shown))
@@ -45,6 +46,8 @@ parts = [
     f"<p align=\"center\">\n{cards}\n</p>",
     "### How they work",
     *map(details, projects),
+    "### University coursework",
+    *map(details, data["coursework"]),
 ]
 (ROOT / "README.md").write_text("\n\n".join(parts) + "\n", encoding="utf-8")
 print("README.md built with", len(projects), "projects")

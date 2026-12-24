@@ -10,7 +10,7 @@
   "projects": [
     {
       "repo": "shift-swap-board", "title": "Shift swap board", "line": "Lifeguards trade pool shifts",
-      "language": "JavaScript", "fish": 0,
+      "language": "JavaScript",
       "stack": ["JavaScript", "Netlify Functions", "Web Push"],
       "details": [
         "Lifeguards see who is giving away, taking or swapping a shift.",
@@ -20,7 +20,7 @@
     },
     {
       "repo": "robot-car-rl", "title": "Robot car RL", "line": "Training sims for a robot car",
-      "language": "Python", "fish": 1,
+      "language": "Python",
       "stack": ["Python", "Gymnasium", "PyGAD", "Unity ML-Agents"],
       "details": [
         "Made for a real camera car with an Arduino Uno and an ESP32-CAM.",
@@ -31,18 +31,19 @@
     },
     {
       "repo": "celcat-to-google-calendar", "title": "Celcat to Calendar", "line": "Timetable sync for students",
-      "language": "JavaScript", "fish": 2,
+      "language": "JavaScript",
       "stack": ["JavaScript", "Google Apps Script"],
       "details": [
         "Adds, moves and removes classes every 6 hours.",
         "Skips modules the student does not attend.",
         "Stops if the timetable returns too little data, so classes are not deleted by mistake."
       ]
-    },
+    }
+  ],
+  "coursework": [
     {
-      "repo": "java-projects", "title": "Java projects", "line": "Shopping list, phone book, vectors",
-      "language": "Java", "fish": 3,
-      "stack": ["Java", "university course"],
+      "repo": "java-projects", "title": "Java",
+      "stack": ["shopping list", "telephone directory", "vector sum"],
       "details": [
         "Shopping list: picks products from a CSV catalogue and saves the list to a file.",
         "Telephone directory: sorts people and companies by number and rejects duplicates.",
@@ -50,9 +51,8 @@
       ]
     },
     {
-      "repo": "cpp-projects", "title": "C++ projects", "line": "Matrix, polynomial, complex, stack",
-      "language": "C++", "fish": 4,
-      "stack": ["C++", "university course"],
+      "repo": "cpp-projects", "title": "C++",
+      "stack": ["matrix", "polynomial", "complex number", "stack"],
       "details": [
         "Four classes: matrix, polynomial, complex number and stack.",
         "They cover operator overloading, exceptions, safe copying and manual memory management."

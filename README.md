@@ -7,11 +7,9 @@ I study in English at Lodz University of Technology (IFE) and write JavaScript, 
 Click a card to see the code.
 
 <p align="center">
-<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="fish/shift-swap-board.webp"><img src="fish/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
-<a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="fish/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
-<a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="fish/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>
-<a href="https://github.com/wojciech-zombirt/java-projects"><img src="fish/java-projects.webp" width="408" alt="Java projects, Java: Shopping list, phone book, vectors"></a>
-<a href="https://github.com/wojciech-zombirt/cpp-projects"><img src="fish/cpp-projects.webp" width="408" alt="C++ projects, C++: Matrix, polynomial, complex, stack"></a>
+<a href="https://github.com/wojciech-zombirt/shift-swap-board"><picture><source media="(max-width: 600px)" srcset="cards/shift-swap-board.webp"><img src="cards/shift-swap-board-wide.webp" width="820" alt="Shift swap board, JavaScript: Lifeguards trade pool shifts"></picture></a>
+<a href="https://github.com/wojciech-zombirt/robot-car-rl"><img src="cards/robot-car-rl.webp" width="408" alt="Robot car RL, Python: Training sims for a robot car"></a>
+<a href="https://github.com/wojciech-zombirt/celcat-to-google-calendar"><img src="cards/celcat-to-google-calendar.webp" width="408" alt="Celcat to Calendar, JavaScript: Timetable sync for students"></a>
 </p>
 
 ### How they work
@@ -47,8 +45,10 @@ Click a card to see the code.
 [Open the code](https://github.com/wojciech-zombirt/celcat-to-google-calendar)
 </details>
 
+### University coursework
+
 <details>
-<summary><b>Java projects</b>: Java, university course</summary>
+<summary><b>Java</b>: shopping list, telephone directory, vector sum</summary>
 
 - Shopping list: picks products from a CSV catalogue and saves the list to a file.
 - Telephone directory: sorts people and companies by number and rejects duplicates.
@@ -58,7 +58,7 @@ Click a card to see the code.
 </details>
 
 <details>
-<summary><b>C++ projects</b>: C++, university course</summary>
+<summary><b>C++</b>: matrix, polynomial, complex number, stack</summary>
 
 - Four classes: matrix, polynomial, complex number and stack.
 - They cover operator overloading, exceptions, safe copying and manual memory management.
